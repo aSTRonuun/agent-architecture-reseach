@@ -1,7 +1,7 @@
 # Tracker Vivo — TCC II
 
 > **Ponto de entrada de cada sessão de trabalho.** Acompanha as 13 atividades do cronograma (Dez/2026–Jun/2027), as pendências herdadas do TCC I e as pendências ativas da monografia LaTeX.
-> **Última atualização:** 22/12/2026 — conclusão da tag `tcc1-final` (`1198a18`), reestruturação de `context/` e remoção de `entregas/`.
+> **Última atualização:** 22/12/2026 — preparação do TCC II concluída em `prep-tcc2` (tag `tcc1-final`, reestruturação de `context/`, remoção de `entregas/`, evolução para `revisor-tcc2`, limpeza dos exemplos do template `ufctex` e atualização de `README.md`/`Makefile`).
 
 ---
 
@@ -52,5 +52,6 @@ Itens migrados de `action_log.md` e `entregas/avaliacao-senior/resumo-revisao-e-
 - [ ] **`2-textuais/5-conclusao.tex` (linha 8 — `\pendencia{Redigir por último.}`):** redigir contribuições, limitações e trabalhos futuros; **converter e atualizar o bloco comentado de ameaças à validade (linhas 10–83, taxonomia de Wohlin et al.)** com o que efetivamente ocorrer na coleta.
 - [ ] **`3-pos-textuais/apendices/apendice-a.tex` (linha 5 — `\pendencia{Incluir os ADRs...}`):** incorporar os ADRs produzidos na Atividade 3 (`decisions.md` §3).
 - [ ] **`1-pre-textuais/resumo.tex` e `1-pre-textuais/abstract.tex`:** reescrever após concluir o Cap. 5 com resultados e conclusões (150–500 palavras, NBR 6028).
+- [ ] **`1-pre-textuais/agradecimentos.tex` (`\pendencia`):** redigir os agradecimentos finais (mantendo o crédito ao template `ufctex`) e descomentar `\imprimiragradecimentos{1-pre-textuais/agradecimentos}` em `documento.tex` na versão final do TCC II.
 - [ ] **`documento.tex` e `2-textuais/3-metodologia.tex`:** na versão final do TCC II, trocar `\entregaparcialtrue` → `\entregaparcialfalse`, atualizar `\data{2026}` → `2027`, preencher banca/folha de aprovação, ajustar tempos verbais da Metodologia (futuro → passado) e incluir ficha catalográfica oficial da Biblioteca da UFC no depósito final.
 - [ ] **[A26 + Parecer Sênior #4] Nota de redação e conferência visual final:** garantir que nenhum meta-comentário ou pendência de planejamento vaze para a prosa final e realizar inspeção visual completa do PDF compilado (quebras de página, quadros, figuras e referências).

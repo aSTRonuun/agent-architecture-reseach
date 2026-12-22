@@ -253,16 +253,11 @@
 	% Elementos pré-textuais
 	\imprimircapa
 	\imprimirfolhaderosto{}
-	% Ficha catalográfica: a do template era um exemplo de outro trabalho; a
-	% definitiva é gerada pela Biblioteca da UFC no depósito final.
-	%\imprimirfichacatalografica{1-pre-textuais/ficha-catalografica}
-	%\imprimirerrata{elementos-pre-textuais/errata}
+	% Ficha catalográfica: inserir o PDF oficial gerado pela Biblioteca da UFC no
+	% depósito final do TCC II.
 	%\imprimirfolhadeaprovacao
-	% Dedicatória, agradecimentos e epígrafe são opcionais; os arquivos ainda
-	% têm o texto de exemplo do template — reativar quando forem redigidos.
-	%\imprimirdedicatoria{1-pre-textuais/dedicatoria}
+	% Agradecimentos: reativar quando redigidos na versão final do TCC II.
 	%\imprimiragradecimentos{1-pre-textuais/agradecimentos}
-	%\imprimirepigrafe{1-pre-textuais/epigrafe}
 	\imprimirresumo{1-pre-textuais/resumo}
 	\imprimirabstract{1-pre-textuais/abstract}
 	\renewcommand*\listfigurename{Lista de Figuras} %Se você comentar esta linha o título da lista fica: LISTA DE ILUSTRAÇÕES
@@ -274,9 +269,6 @@
 	%\imprimirlistadealgoritmos
 	%\imprimirlistadecodigosfonte
 	\imprimirlistadeabreviaturasesiglas
-	% Lista de símbolos: a do template era de outro trabalho; o arquivo
-	% 1-pre-textuais/lista-de-simbolos.tex precisa ser reescrito antes de voltar.
-	%\imprimirlistadesimbolos{1-pre-textuais/lista-de-simbolos}
 	\imprimirsumario
 
 	\setcounter{table}{0}% Deixe este comando antes da primeira tabela.
@@ -295,7 +287,6 @@
 	%Elementos pós-textuais
 	\bibliographystyle{abntex2-alf}
 	\bibliography{3-pos-textuais/referencias}
-%	\imprimirglossario
 	% O protocolo da busca (Cap. 2) e a delimitação das responsabilidades do
 	% harness são os apêndices já redigidos e precisam estar no PDF da entrega
 	% parcial: os Caps. 1 e 2 remetem ao primeiro; os Caps. 3 e 4, ao segundo.
@@ -305,22 +296,12 @@
 		\input{3-pos-textuais/apendices/apendice-delimitacao}
 	\else
 	\imprimirapendices
-		% Adicione aqui os apendices do seu trabalho
+		% Adicione aqui os apêndices do trabalho final
 		\input{3-pos-textuais/apendices/apendice-a}
 		\input{3-pos-textuais/apendices/apendice-busca}
 		\input{3-pos-textuais/apendices/apendice-delimitacao}
-		% apendice-b/c/d são exemplos do template (questionário, código-fonte,
-		% artigo de outro trabalho) sem relação com este TCC — desativados até
-		% que o autor tenha apêndices reais para incluir.
-		%\input{3-pos-textuais/apendices/apendice-b}
-		%\input{3-pos-textuais/apendices/apendice-c}
-		%\input{3-pos-textuais/apendices/apendice-d}
-	\imprimiranexos
-		% Adicione aqui os anexos do seu trabalho
-		% anexo-a/b são exemplos do template, sem relação com este TCC —
-		% desativados até que o autor tenha anexos reais para incluir.
-		%\input{3-pos-textuais/anexos/anexo-a}
-		%\input{3-pos-textuais/anexos/anexo-b}
+	% Descomentar \imprimiranexos caso haja anexos reais na versão final.
+	%\imprimiranexos
 	\imprimirindice
 	\fi
 
