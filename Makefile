@@ -23,6 +23,8 @@
 
 filename=documento
 
+.PHONY: all compile tectonic clean
+
 all: compile
 	
 compile:
@@ -39,6 +41,9 @@ compile:
 	pdflatex $(filename).tex
 	pdflatex $(filename).tex
 	@echo "Processo finalizado com sucesso!"
+
+tectonic:
+	tectonic $(filename).tex
 
 	
 clean:
